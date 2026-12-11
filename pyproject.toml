@@ -70,17 +70,17 @@ extend-select = [
 ]
 extend-ignore = [
     "complex-structure",
-    "f-string",
     "missing-whitespace-around-arithmetic-operator",
     "module-import-not-at-top-of-file",
     "multiple-spaces-after-comma",
     "non-empty-init-module",
     "printf-string-formatting",
+    "str-format",
     "tab-after-comma",
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"doc/conf.py" = ["exec-builtin"]
+"doc/conf.py" = ["exec"]
 
 [tool.ruff.lint.flake8-quotes]
 docstring-quotes = "double"
