@@ -1115,7 +1115,7 @@ class InlineInitializer(Initializer):
                 yield v
 
 
-def Constant(vdecl: Declarator, data: str) -> Initializer:  # ruff:ignore[invalid-function-name]
+def Constant(vdecl: Declarator, data: str) -> Initializer:  # ruff:ignore[non-lowercase-function-name]
     return Initializer(Const(vdecl), data)
 
 
